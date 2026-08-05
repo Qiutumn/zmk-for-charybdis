@@ -1,19 +1,6 @@
 layout: {zmk_keyboard: charybdis}
 layers:
   Base:
-  - '`'
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - '6'
-  - '7'
-  - '8'
-  - '9'
-  - '0'
-  - \
-  - Tab
   - Q
   - W
   - E
@@ -24,21 +11,17 @@ layers:
   - I
   - O
   - P
-  - BSPC
-  - Shift
-  - A
-  - S
-  - D
-  - F
+  - {t: A, h: Cmd}
+  - {t: S, h: Alt}
+  - {t: D, h: Shift}
+  - {t: F, h: Ctrl}
   - G
   - H
-  - J
-  - K
-  - L
-  - ;
-  - ''''
-  - Ctrl
-  - {t: Z, h: Mouse}
+  - {t: J, h: Ctrl}
+  - {t: K, h: Shift}
+  - {t: L, h: Alt}
+  - {t: ;, h: Cmd}
+  - Z
   - X
   - C
   - V
@@ -47,156 +30,95 @@ layers:
   - M
   - ','
   - .
-  - {t: /, h: Mouse}
-  - ESC
-  - LEFT WIN
-  - Space
-  - {t: Enter, h: Lower}
-  - {t: Enter, h: Raise}
-  - Alt
-  - Alt
-  - CAPSLOCK
+  - /
+  - {t: Tab, h: Symbols}
   - DEL
-  Lower:
-  - '~'
-  - '!'
-  - '#'
-  - $
-  - $
-  - '%'
-  - ^
-  - '&'
-  - '*'
-  - (
-  - )
-  - '|'
-  - '`'
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '['
-  - ']'
-  - F1
-  - F2
-  - F3
-  - F4
-  - BSPC
-  - LSHFT
-  - '5'
-  - '6'
-  - '7'
-  - '8'
-  - Tab
-  - \
-  - F5
-  - F6
-  - F7
-  - F8
-  - PgUp
-  - Ctrl
-  - '9'
-  - '0'
-  - '-'
-  - '='
-  - ESC
-  - DEL
-  - F9
-  - F10
-  - F11
-  - F12
-  - PgDn
-  - LEFT WIN
-  - Space
-  - {type: held}
-  - Enter
-  - Alt
-  - ''
-  - ''
-  - ''
-  Raise:
-  - F12
-  - F1
-  - F2
-  - F3
-  - F4
-  - F5
-  - F6
-  - F7
-  - F8
-  - F9
-  - F10
-  - F11
-  - Sft+`
+  - {t: ESC, h: Mouse}
+  - {t: Enter, h: Numbers}
+  - {t: Space, h: Shift}
+  Symbols:
   - Sft+1
   - Sft+2
   - Sft+3
   - Sft+4
-  - Sft+[
-  - Sft+]
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - LSHFT
   - Sft+5
   - Sft+6
   - Sft+7
   - Sft+8
-  - ''
-  - Sft+\
-  - ''
-  - ↑
-  - ''
-  - ''
-  - ''
-  - Ctrl
   - Sft+9
   - Sft+0
+  - '`'
+  - Sft+`
+  - \
+  - Sft+\
   - Sft+-
+  - '-'
   - Sft+=
-  - ''
-  - ''
-  - ←
-  - ↓
-  - →
-  - ''
-  - ''
-  - LEFT WIN
-  - Space
-  - Enter
+  - '='
+  - Sft+[
+  - Sft+]
+  - Sft+,
+  - Sft+.
+  - '['
+  - ']'
+  - Sft+;
+  - ;
+  - Sft+'
+  - ''''
+  - Sft+/
+  - /
   - {type: held}
-  - Alt
-  - ''
-  - ''
-  - ''
+  - DEL
+  - ESC
+  - Enter
+  - Space
+  Numbers:
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - BSPC
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - '4'
+  - '5'
+  - '6'
+  - '-'
+  - '='
+  - F11
+  - F12
+  - Home
+  - End
+  - DEL
+  - '1'
+  - '2'
+  - '3'
+  - .
+  - /
+  - Tab
+  - DEL
+  - ESC
+  - {type: held}
+  - Space
   Mouse:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
-  - ''
+  - {t: BT, h: '3'}
   - BT CLR
   - BT CLR
-  - ''
+  - {t: BT, h: '3'}
   - {t: BT, h: '2'}
   - {t: BT, h: '1'}
   - {t: BT, h: '0'}
-  - ''
-  - ''
   - ''
   - ''
   - '&mkp MCLK'
@@ -205,11 +127,9 @@ layers:
   - ''
   - ''
   - '&mkp MCLK'
-  - ''
   - ''
   - ''
   - '&bootloader'
-  - {type: held}
   - '&mkp RCLK'
   - Scroll
   - '&mkp LCLK'
@@ -218,42 +138,23 @@ layers:
   - '&mkp LCLK'
   - Scroll
   - '&mkp RCLK'
-  - ''
   - '&bootloader'
-  - ''
   - '&mkp LCLK'
   - '&mkp RCLK'
+  - {type: held}
   - '&mkp RCLK'
   - '&mkp LCLK'
-  - ''
-  - ''
-  - ''
   Scroll:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
-  - ''
+  - {t: BT, h: '3'}
   - BT CLR
   - BT CLR
-  - ''
+  - {t: BT, h: '3'}
   - {t: BT, h: '2'}
   - {t: BT, h: '1'}
   - {t: BT, h: '0'}
-  - ''
-  - ''
   - ''
   - ''
   - '&mkp MCLK'
@@ -264,24 +165,18 @@ layers:
   - '&mkp MCLK'
   - ''
   - ''
-  - ''
   - '&bootloader'
-  - {type: held}
   - '&mkp RCLK'
   - {type: held}
   - '&mkp LCLK'
   - ''
-  - ''
+  - '&studio_unlock'
   - '&mkp LCLK'
   - ''
   - '&mkp RCLK'
-  - ''
   - '&bootloader'
-  - ''
   - '&mkp LCLK'
   - '&mkp RCLK'
+  - {type: held}
   - '&mkp RCLK'
   - '&mkp LCLK'
-  - ''
-  - ''
-  - ''
